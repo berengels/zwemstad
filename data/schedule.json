@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T08:44:33.326Z",
-  "attemptedAt": "2026-12-04T08:44:33.326Z",
+  "generatedAt": "2026-12-04T17:55:37.187Z",
+  "attemptedAt": "2026-12-04T17:55:37.187Z",
   "timezone": "Europe/Amsterdam",
   "registrySource": "https://www.rotterdamzwemt.nl/",
   "sources": [
@@ -16,7 +16,7 @@
       "poolId": "feijenoord",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-04T08:44:33.326Z",
+      "checkedAt": "2026-12-04T17:55:37.187Z",
       "count": 82,
       "message": "Gedateerd bronrooster"
     },
@@ -39,7 +39,7 @@
         "2026-12-12",
         "2026-12-13"
       ],
-      "checkedAt": "2026-12-04T08:44:33.326Z",
+      "checkedAt": "2026-12-04T17:55:37.187Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -62,7 +62,7 @@
         "2026-12-12",
         "2026-12-13"
       ],
-      "checkedAt": "2026-12-04T08:44:33.326Z",
+      "checkedAt": "2026-12-04T17:55:37.187Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -70,7 +70,7 @@
       "poolId": "ijsselmonde",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-04T08:44:33.326Z",
+      "checkedAt": "2026-12-04T17:55:37.187Z",
       "count": 84,
       "message": "Gedateerd bronrooster"
     },
@@ -78,7 +78,7 @@
       "poolId": "oostelijk",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-04T08:44:33.326Z",
+      "checkedAt": "2026-12-04T17:55:37.187Z",
       "count": 50,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -86,7 +86,7 @@
       "poolId": "oostervant",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-04T08:44:33.326Z",
+      "checkedAt": "2026-12-04T17:55:37.187Z",
       "count": 66,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -107,7 +107,7 @@
         "2026-12-12",
         "2026-12-13"
       ],
-      "checkedAt": "2026-12-04T08:44:33.326Z",
+      "checkedAt": "2026-12-04T17:55:37.187Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 12 dagen in het bronrooster"
     },
@@ -130,7 +130,7 @@
         "2026-12-12",
         "2026-12-13"
       ],
-      "checkedAt": "2026-12-04T08:44:33.326Z",
+      "checkedAt": "2026-12-04T17:55:37.187Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -138,7 +138,7 @@
       "poolId": "rozenburcht",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-04T08:44:33.326Z",
+      "checkedAt": "2026-12-04T17:55:37.187Z",
       "count": 82,
       "message": "Gedateerd bronrooster"
     },
@@ -146,7 +146,7 @@
       "poolId": "vanmaanen",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-04T08:44:33.326Z",
+      "checkedAt": "2026-12-04T17:55:37.187Z",
       "count": 48,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -154,7 +154,7 @@
       "poolId": "west",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-04T08:44:33.326Z",
+      "checkedAt": "2026-12-04T17:55:37.187Z",
       "count": 71,
       "message": "Gedateerd bronrooster"
     },
@@ -162,7 +162,7 @@
       "poolId": "wilgenring",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-04T08:44:33.326Z",
+      "checkedAt": "2026-12-04T17:55:37.187Z",
       "count": 98,
       "message": "Gedateerd bronrooster"
     },
@@ -170,7 +170,7 @@
       "poolId": "zevenkamp",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-04T08:44:33.326Z",
+      "checkedAt": "2026-12-04T17:55:37.187Z",
       "count": 51,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -178,7 +178,7 @@
       "poolId": "zwemcentrum",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-04T08:44:33.326Z",
+      "checkedAt": "2026-12-04T17:55:37.187Z",
       "count": 110,
       "message": "Gedateerd bronrooster"
     }
