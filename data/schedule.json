@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T02:26:37.286Z",
-  "attemptedAt": "2026-12-12T02:26:37.286Z",
+  "generatedAt": "2026-12-12T18:02:54.019Z",
+  "attemptedAt": "2026-12-12T18:02:54.019Z",
   "timezone": "Europe/Amsterdam",
   "registrySource": "https://www.rotterdamzwemt.nl/",
   "sources": [
@@ -16,7 +16,7 @@
       "poolId": "feijenoord",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-12T02:26:37.286Z",
+      "checkedAt": "2026-12-12T18:02:54.019Z",
       "count": 76,
       "message": "Gedateerd bronrooster"
     },
@@ -24,7 +24,7 @@
       "poolId": "hoek",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-12T02:26:37.286Z",
+      "checkedAt": "2026-12-12T18:02:54.019Z",
       "count": 7,
       "message": "Gedateerd bronrooster"
     },
@@ -47,7 +47,7 @@
         "2026-12-19",
         "2026-12-20"
       ],
-      "checkedAt": "2026-12-12T02:26:37.286Z",
+      "checkedAt": "2026-12-12T18:02:54.019Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -55,7 +55,7 @@
       "poolId": "ijsselmonde",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-12T02:26:37.286Z",
+      "checkedAt": "2026-12-12T18:02:54.019Z",
       "count": 92,
       "message": "Gedateerd bronrooster"
     },
@@ -63,7 +63,7 @@
       "poolId": "oostelijk",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-12T02:26:37.286Z",
+      "checkedAt": "2026-12-12T18:02:54.019Z",
       "count": 50,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -71,7 +71,7 @@
       "poolId": "oostervant",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-12T02:26:37.286Z",
+      "checkedAt": "2026-12-12T18:02:54.019Z",
       "count": 66,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -92,7 +92,7 @@
         "2026-12-19",
         "2026-12-20"
       ],
-      "checkedAt": "2026-12-12T02:26:37.286Z",
+      "checkedAt": "2026-12-12T18:02:54.019Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 12 dagen in het bronrooster"
     },
@@ -115,7 +115,7 @@
         "2026-12-19",
         "2026-12-20"
       ],
-      "checkedAt": "2026-12-12T02:26:37.286Z",
+      "checkedAt": "2026-12-12T18:02:54.019Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -123,7 +123,7 @@
       "poolId": "rozenburcht",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-12T02:26:37.286Z",
+      "checkedAt": "2026-12-12T18:02:54.019Z",
       "count": 82,
       "message": "Gedateerd bronrooster"
     },
@@ -131,7 +131,7 @@
       "poolId": "vanmaanen",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-12T02:26:37.286Z",
+      "checkedAt": "2026-12-12T18:02:54.019Z",
       "count": 48,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -139,26 +139,23 @@
       "poolId": "west",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-12T02:26:37.286Z",
+      "checkedAt": "2026-12-12T18:02:54.019Z",
       "count": 71,
       "message": "Gedateerd bronrooster"
     },
     {
       "poolId": "wilgenring",
       "status": "ok",
-      "closedDates": [
-        "2026-12-11",
-        "2026-12-18"
-      ],
-      "checkedAt": "2026-12-12T02:26:37.286Z",
-      "count": 92,
+      "closedDates": [],
+      "checkedAt": "2026-12-12T18:02:54.019Z",
+      "count": 96,
       "message": "Gedateerd bronrooster"
     },
     {
       "poolId": "zevenkamp",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-12T02:26:37.286Z",
+      "checkedAt": "2026-12-12T18:02:54.019Z",
       "count": 51,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -166,7 +163,7 @@
       "poolId": "zwemcentrum",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-12T02:26:37.286Z",
+      "checkedAt": "2026-12-12T18:02:54.019Z",
       "count": 108,
       "message": "Gedateerd bronrooster"
     }
@@ -2717,6 +2714,18 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
     },
     {
+      "id": "fb06b7b64d4e559896",
+      "poolId": "wilgenring",
+      "date": "2026-12-11",
+      "start": "15:00",
+      "end": "16:00",
+      "title": "Zwemles Kleine groep",
+      "bassin": "Instructiebad en wedstrijdbad",
+      "category": "Zwemles",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+    },
+    {
       "id": "c58aed75558e635898",
       "poolId": "west",
       "date": "2026-12-11",
@@ -2727,6 +2736,18 @@
       "category": "Zwemles",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
+    },
+    {
+      "id": "c3074ce3bd0a532bff",
+      "poolId": "wilgenring",
+      "date": "2026-12-11",
+      "start": "16:00",
+      "end": "18:15",
+      "title": "Zwemles ABC",
+      "bassin": "Instructiebad en wedstrijdbad",
+      "category": "Zwemles",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
       "id": "7201842b8d9b275375",
@@ -8213,6 +8234,18 @@
       "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
     },
     {
+      "id": "ae9df548b5c614a819",
+      "poolId": "wilgenring",
+      "date": "2026-12-18",
+      "start": "15:00",
+      "end": "16:00",
+      "title": "Zwemles Kleine groep",
+      "bassin": "Instructiebad en wedstrijdbad",
+      "category": "Zwemles",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+    },
+    {
       "id": "01dd1a1da530d26b81",
       "poolId": "oostelijk",
       "date": "2026-12-18",
@@ -8295,6 +8328,18 @@
       "category": "Zwemles",
       "kind": "weekly",
       "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
+      "id": "911eadbc4df2095dee",
+      "poolId": "wilgenring",
+      "date": "2026-12-18",
+      "start": "16:00",
+      "end": "18:15",
+      "title": "Zwemles ABC",
+      "bassin": "Instructiebad en wedstrijdbad",
+      "category": "Zwemles",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
       "id": "ae8503081f2bfbd4a4",
