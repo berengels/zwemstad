@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T00:51:42.781Z",
-  "attemptedAt": "2026-12-14T00:51:42.781Z",
+  "generatedAt": "2026-12-14T19:02:48.223Z",
+  "attemptedAt": "2026-12-14T19:02:48.223Z",
   "timezone": "Europe/Amsterdam",
   "registrySource": "https://www.rotterdamzwemt.nl/",
   "sources": [
@@ -16,15 +16,15 @@
       "poolId": "feijenoord",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-14T00:51:42.781Z",
-      "count": 57,
+      "checkedAt": "2026-12-14T19:02:48.223Z",
+      "count": 59,
       "message": "Gedateerd bronrooster"
     },
     {
       "poolId": "hoek",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-14T00:51:42.781Z",
+      "checkedAt": "2026-12-14T19:02:48.223Z",
       "count": 27,
       "message": "Gedateerd bronrooster"
     },
@@ -47,7 +47,7 @@
         "2026-12-26",
         "2026-12-27"
       ],
-      "checkedAt": "2026-12-14T00:51:42.781Z",
+      "checkedAt": "2026-12-14T19:02:48.223Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -55,15 +55,15 @@
       "poolId": "ijsselmonde",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-14T00:51:42.781Z",
-      "count": 92,
+      "checkedAt": "2026-12-14T19:02:48.223Z",
+      "count": 90,
       "message": "Gedateerd bronrooster"
     },
     {
       "poolId": "oostelijk",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-14T00:51:42.781Z",
+      "checkedAt": "2026-12-14T19:02:48.223Z",
       "count": 50,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -71,7 +71,7 @@
       "poolId": "oostervant",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-14T00:51:42.781Z",
+      "checkedAt": "2026-12-14T19:02:48.223Z",
       "count": 66,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -92,7 +92,7 @@
         "2026-12-26",
         "2026-12-27"
       ],
-      "checkedAt": "2026-12-14T00:51:42.781Z",
+      "checkedAt": "2026-12-14T19:02:48.223Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 12 dagen in het bronrooster"
     },
@@ -115,47 +115,52 @@
         "2026-12-26",
         "2026-12-27"
       ],
-      "checkedAt": "2026-12-14T00:51:42.781Z",
+      "checkedAt": "2026-12-14T19:02:48.223Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
     {
       "poolId": "rozenburcht",
       "status": "ok",
-      "closedDates": [],
-      "checkedAt": "2026-12-14T00:51:42.781Z",
-      "count": 82,
+      "closedDates": [
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "checkedAt": "2026-12-14T19:02:48.223Z",
+      "count": 62,
       "message": "Gedateerd bronrooster"
     },
     {
       "poolId": "vanmaanen",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-14T00:51:42.781Z",
+      "checkedAt": "2026-12-14T19:02:48.223Z",
       "count": 48,
       "message": "Standaardweek; uitzonderingen controleren"
     },
     {
       "poolId": "west",
       "status": "ok",
-      "closedDates": [],
-      "checkedAt": "2026-12-14T00:51:42.781Z",
-      "count": 71,
+      "closedDates": [
+        "2026-12-27"
+      ],
+      "checkedAt": "2026-12-14T19:02:48.223Z",
+      "count": 56,
       "message": "Gedateerd bronrooster"
     },
     {
       "poolId": "wilgenring",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-14T00:51:42.781Z",
-      "count": 96,
+      "checkedAt": "2026-12-14T19:02:48.223Z",
+      "count": 81,
       "message": "Gedateerd bronrooster"
     },
     {
       "poolId": "zevenkamp",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-14T00:51:42.781Z",
+      "checkedAt": "2026-12-14T19:02:48.223Z",
       "count": 51,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -163,8 +168,8 @@
       "poolId": "zwemcentrum",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-14T00:51:42.781Z",
-      "count": 89,
+      "checkedAt": "2026-12-14T19:02:48.223Z",
+      "count": 88,
       "message": "Gedateerd bronrooster"
     }
   ],
@@ -502,18 +507,6 @@
       "title": "Banenzwemmen 55+",
       "bassin": "25 meter doelgroepenbad - half bad",
       "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
-    },
-    {
-      "id": "7d97b6e09b5eb216a7",
-      "poolId": "zwemcentrum",
-      "date": "2026-12-14",
-      "start": "12:30",
-      "end": "13:00",
-      "title": "Fifty Fit",
-      "bassin": "25 meter doelgroepenbad - half bad",
-      "category": "Aquasport",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
     },
@@ -1982,18 +1975,6 @@
       "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
     },
     {
-      "id": "481b0ae82157576fcb",
-      "poolId": "ijsselmonde",
-      "date": "2026-12-15",
-      "start": "18:30",
-      "end": "19:15",
-      "title": "Zwemvaardigheid 1, 2 of 3",
-      "bassin": "Wedstrijd- en instructiebad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
-    },
-    {
       "id": "d41fc36e6a85d0453c",
       "poolId": "ijsselmonde",
       "date": "2026-12-15",
@@ -2568,18 +2549,6 @@
       "category": "Vrij zwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "ebc236acbcbc639a4e",
-      "poolId": "ijsselmonde",
-      "date": "2026-12-16",
-      "start": "10:00",
-      "end": "10:45",
-      "title": "Zwemles 60+",
-      "bassin": "Wedstrijd- en instructiebad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
       "id": "5809455919b8f265a6",
@@ -3480,6 +3449,18 @@
       "category": "Banenzwemmen",
       "kind": "weekly",
       "sourceUrl": "https://zevenkampsering.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
+      "id": "f7d846d05d6c314266",
+      "poolId": "ijsselmonde",
+      "date": "2026-12-17",
+      "start": "07:00",
+      "end": "08:30",
+      "title": "Banenzwemmen",
+      "bassin": "Wedstrijdbad",
+      "category": "Banenzwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
       "id": "ea008e928ba6c5ad9e",
@@ -4778,6 +4759,18 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
     },
     {
+      "id": "5d51a46b3119d325fb",
+      "poolId": "feijenoord",
+      "date": "2026-12-18",
+      "start": "15:45",
+      "end": "18:00",
+      "title": "Sport Mee zwemles (Ondiepe groepen)",
+      "bassin": "Doelgroepenbad",
+      "category": "Zwemles",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
+    },
+    {
       "id": "8d4566d1e5843c48bf",
       "poolId": "zevenkamp",
       "date": "2026-12-18",
@@ -4956,6 +4949,18 @@
       "category": "Zwemles",
       "kind": "weekly",
       "sourceUrl": "https://zevenkampsering.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
+      "id": "f65625c261c3429dd1",
+      "poolId": "feijenoord",
+      "date": "2026-12-18",
+      "start": "19:15",
+      "end": "21:00",
+      "title": "Vrijzwemmen Heren",
+      "bassin": "Gehele accommodatie",
+      "category": "Vrij zwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
     },
     {
       "id": "5796ee808e78141c8a",
@@ -5498,6 +5503,18 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
+      "id": "90d1ef16ee2cefb2cb",
+      "poolId": "west",
+      "date": "2026-12-20",
+      "start": "08:30",
+      "end": "09:00",
+      "title": "Baby- en Peuterzwemmen 0 tot 2 jaar",
+      "bassin": "Recreatiebad",
+      "category": "Baby & peuter",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
+    },
+    {
       "id": "bd9f4aeb8c6722cd3d",
       "poolId": "vanmaanen",
       "date": "2026-12-20",
@@ -5594,6 +5611,18 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-hoek-van-holland-hoekse-badje"
     },
     {
+      "id": "e81a71bea53b700728",
+      "poolId": "west",
+      "date": "2026-12-20",
+      "start": "09:00",
+      "end": "09:30",
+      "title": "Baby- en Peuterzwemmen 0 tot 2 jaar",
+      "bassin": "Recreatiebad",
+      "category": "Baby & peuter",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
+    },
+    {
       "id": "eaa272e90698a42552",
       "poolId": "zwemcentrum",
       "date": "2026-12-20",
@@ -5616,18 +5645,6 @@
       "category": "Overig",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
-    },
-    {
-      "id": "fe422813142f54e665",
-      "poolId": "west",
-      "date": "2026-12-20",
-      "start": "09:00",
-      "end": "17:00",
-      "title": "Diplomazwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "1b6cf82368f5e04904",
@@ -5664,6 +5681,30 @@
       "category": "Baby & peuter",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
+    },
+    {
+      "id": "ebe3006ed08e88dd4c",
+      "poolId": "west",
+      "date": "2026-12-20",
+      "start": "09:30",
+      "end": "10:00",
+      "title": "Baby- en Peuterzwemmen 2 tot 4 jaar",
+      "bassin": "Recreatiebad",
+      "category": "Baby & peuter",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
+    },
+    {
+      "id": "20b5a3b3cb9cdd33fb",
+      "poolId": "west",
+      "date": "2026-12-20",
+      "start": "10:00",
+      "end": "12:00",
+      "title": "Gezinszwemmen",
+      "bassin": "Gehele accommodatie",
+      "category": "Vrij zwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "377cda5a1a1b997fcf",
@@ -5870,6 +5911,18 @@
       "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
     },
     {
+      "id": "29be87d83be0692b15",
+      "poolId": "west",
+      "date": "2026-12-20",
+      "start": "12:00",
+      "end": "13:00",
+      "title": "Banenzwemmen",
+      "bassin": "Wedstrijdbad",
+      "category": "Banenzwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
+    },
+    {
       "id": "4ebb43618d5efe37ee",
       "poolId": "hoek",
       "date": "2026-12-20",
@@ -5916,6 +5969,18 @@
       "category": "Banenzwemmen",
       "kind": "weekly",
       "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
+      "id": "9fe3f65134fd4b1997",
+      "poolId": "west",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "end": "15:00",
+      "title": "Vrijzwemmen",
+      "bassin": "Gehele accommodatie",
+      "category": "Vrij zwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "bfd1d06480261f5d7a",
@@ -5966,6 +6031,18 @@
       "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
     },
     {
+      "id": "0e13a7d8688809f24c",
+      "poolId": "wilgenring",
+      "date": "2026-12-21",
+      "start": "07:00",
+      "end": "08:45",
+      "title": "Banenzwemmen",
+      "bassin": "Wedstrijdbad",
+      "category": "Banenzwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+    },
+    {
       "id": "259fa8aa21de6c01eb",
       "poolId": "ijsselmonde",
       "date": "2026-12-21",
@@ -5988,18 +6065,6 @@
       "category": "Banenzwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
-    },
-    {
-      "id": "f7d143181540659ae6",
-      "poolId": "wilgenring",
-      "date": "2026-12-21",
-      "start": "07:00",
-      "end": "09:15",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
       "id": "4c0fb99106e1ba76ed",
@@ -6098,16 +6163,16 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
     },
     {
-      "id": "04c2233566f49b40bb",
-      "poolId": "wilgenring",
+      "id": "511bca150dddccaff0",
+      "poolId": "west",
       "date": "2026-12-21",
       "start": "10:00",
-      "end": "12:00",
-      "title": "Vrijzwemmen (Recreatiebad)",
-      "bassin": "Recreatiebad, whirlpool, glijbaan",
-      "category": "Vrij zwemmen",
+      "end": "11:30",
+      "title": "Vakantiezwemles",
+      "bassin": "Gehele accommodatie",
+      "category": "Zwemles",
       "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "cf91b77c27998343d4",
@@ -6120,6 +6185,18 @@
       "category": "Baby & peuter",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
+    },
+    {
+      "id": "d421ff61c41328031b",
+      "poolId": "wilgenring",
+      "date": "2026-12-21",
+      "start": "10:00",
+      "end": "11:55",
+      "title": "Gezinszwemmen",
+      "bassin": "Alle baden",
+      "category": "Vrij zwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
       "id": "da13c9077b4542896d",
@@ -6182,23 +6259,23 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
-      "id": "2b600d8d37de9fb30e",
+      "id": "af967e7c0b0bffd02c",
       "poolId": "rozenburcht",
       "date": "2026-12-21",
       "start": "12:00",
-      "end": "13:00",
-      "title": "Schoolzwemmen",
+      "end": "14:00",
+      "title": "Vrijzwemmen",
       "bassin": "Wedstrijdbad",
-      "category": "Zwemles",
+      "category": "Vrij zwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
     },
     {
-      "id": "aed62f798fda305afe",
+      "id": "b9629c63931535f961",
       "poolId": "wilgenring",
       "date": "2026-12-21",
       "start": "12:00",
-      "end": "12:55",
+      "end": "13:00",
       "title": "Banenzwemmen",
       "bassin": "Wedstrijdbad",
       "category": "Banenzwemmen",
@@ -6266,16 +6343,28 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
     },
     {
-      "id": "dc3a81ca9b1396168a",
+      "id": "0f7d2be4e3afb38c44",
       "poolId": "wilgenring",
       "date": "2026-12-21",
-      "start": "13:00",
-      "end": "15:00",
-      "title": "Vrijzwemmen (Recreatiebad)",
-      "bassin": "Recreatiebad, whirlpool, glijbaan",
+      "start": "13:15",
+      "end": "16:30",
+      "title": "Gezinszwemmen",
+      "bassin": "Alle baden",
       "category": "Vrij zwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+    },
+    {
+      "id": "e304a145ae5f36044d",
+      "poolId": "west",
+      "date": "2026-12-21",
+      "start": "13:15",
+      "end": "15:15",
+      "title": "Gezinszwemmen",
+      "bassin": "Gehele accommodatie",
+      "category": "Vrij zwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "62fdd2afd513756200",
@@ -6290,12 +6379,12 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
     },
     {
-      "id": "3c20fb412ee3e1b677",
+      "id": "db46e406fe80e4c48e",
       "poolId": "rozenburcht",
       "date": "2026-12-21",
       "start": "14:30",
       "end": "17:45",
-      "title": "Zwemles ABC",
+      "title": "Vakantiezwemles ABC",
       "bassin": "Wedstrijdbad",
       "category": "Zwemles",
       "kind": "dated",
@@ -6314,38 +6403,14 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "dda433fd4601b38ba7",
+      "id": "5f11ccf2eba7e4ea8c",
       "poolId": "west",
       "date": "2026-12-21",
-      "start": "15:00",
-      "end": "15:30",
-      "title": "Zwemles Kleine groep",
+      "start": "15:30",
+      "end": "17:30",
+      "title": "Vrijzwemmen",
       "bassin": "Gehele accommodatie",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "ebdec7cc78218d9c2a",
-      "poolId": "wilgenring",
-      "date": "2026-12-21",
-      "start": "15:15",
-      "end": "18:15",
-      "title": "Zwemles ABC",
-      "bassin": "Instructiebad en wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "77ac161c5c214912b6",
-      "poolId": "west",
-      "date": "2026-12-21",
-      "start": "15:45",
-      "end": "18:00",
-      "title": "Zwemles ABC",
-      "bassin": "Gehele accommodatie",
-      "category": "Zwemles",
+      "category": "Vrij zwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
@@ -6384,18 +6449,6 @@
       "category": "Overig",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-hoek-van-holland-hoekse-badje"
-    },
-    {
-      "id": "06586df26618168fa3",
-      "poolId": "west",
-      "date": "2026-12-21",
-      "start": "18:00",
-      "end": "19:00",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "11f9cf9aca68ab2a54",
@@ -6458,6 +6511,18 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
+      "id": "be3be962b5220a0a5d",
+      "poolId": "wilgenring",
+      "date": "2026-12-21",
+      "start": "20:00",
+      "end": "22:00",
+      "title": "Banenzwemmen",
+      "bassin": "Wedstrijdbad",
+      "category": "Banenzwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+    },
+    {
       "id": "eb0b7ffe783c807a32",
       "poolId": "wilgenring",
       "date": "2026-12-21",
@@ -6492,18 +6557,6 @@
       "category": "Aquasport",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
-    },
-    {
-      "id": "bc577ec132a26bff94",
-      "poolId": "wilgenring",
-      "date": "2026-12-21",
-      "start": "21:00",
-      "end": "22:00",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
       "id": "79008ee87288c19db4",
@@ -6566,12 +6619,12 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
     },
     {
-      "id": "1152b539cf16576367",
+      "id": "0e6598edf2e66407f5",
       "poolId": "west",
       "date": "2026-12-22",
       "start": "09:00",
-      "end": "11:30",
-      "title": "Zwemles Dames",
+      "end": "10:30",
+      "title": "Vakantiezwemles",
       "bassin": "Gehele accommodatie",
       "category": "Zwemles",
       "kind": "dated",
@@ -6674,30 +6727,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "ab213a17cf495faa29",
-      "poolId": "wilgenring",
-      "date": "2026-12-22",
-      "start": "10:00",
-      "end": "10:30",
-      "title": "Baby- en Peuter zwemles 3 mnd tot 1 jaar",
-      "bassin": "Instructiebad",
-      "category": "Baby & peuter",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "57d8638d40cd0a8ea2",
-      "poolId": "wilgenring",
-      "date": "2026-12-22",
-      "start": "10:30",
-      "end": "11:00",
-      "title": "Baby- en Peuter zwemles 1 tot 2 jaar",
-      "bassin": "Instructiebad",
-      "category": "Baby & peuter",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
       "id": "388118aeea58adc5fd",
       "poolId": "hoek",
       "date": "2026-12-22",
@@ -6710,28 +6739,16 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-hoek-van-holland-hoekse-badje"
     },
     {
-      "id": "dad55bbb1ee3d28d8a",
-      "poolId": "wilgenring",
+      "id": "db7004e20851cfec5e",
+      "poolId": "west",
       "date": "2026-12-22",
       "start": "11:00",
-      "end": "11:30",
-      "title": "Baby- en Peuter zwemles 2 tot 4 jaar",
-      "bassin": "Instructiebad",
-      "category": "Baby & peuter",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "015f1d85048436a548",
-      "poolId": "wilgenring",
-      "date": "2026-12-22",
-      "start": "12:00",
-      "end": "12:55",
+      "end": "12:00",
       "title": "Banenzwemmen",
       "bassin": "Wedstrijdbad",
       "category": "Banenzwemmen",
       "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "289d504b50c037ee3b",
@@ -6756,6 +6773,42 @@
       "category": "Overig",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-hoek-van-holland-hoekse-badje"
+    },
+    {
+      "id": "eecf097b2d6a3c645a",
+      "poolId": "wilgenring",
+      "date": "2026-12-22",
+      "start": "12:00",
+      "end": "13:00",
+      "title": "Banenzwemmen",
+      "bassin": "Wedstrijdbad",
+      "category": "Banenzwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+    },
+    {
+      "id": "3efdf473c09b538514",
+      "poolId": "west",
+      "date": "2026-12-22",
+      "start": "12:15",
+      "end": "15:15",
+      "title": "Vrijzwemmen",
+      "bassin": "Gehele accommodatie",
+      "category": "Vrij zwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
+    },
+    {
+      "id": "ab0ade9a73611a4627",
+      "poolId": "wilgenring",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "end": "14:30",
+      "title": "Zwemles Volwassen",
+      "bassin": "Wedstrijdbad",
+      "category": "Zwemles",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
       "id": "3455d3d2da40735f7a",
@@ -6792,18 +6845,6 @@
       "category": "Zwemles",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
-    },
-    {
-      "id": "9f7b5c4f5b9e35fb7d",
-      "poolId": "wilgenring",
-      "date": "2026-12-22",
-      "start": "13:30",
-      "end": "14:30",
-      "title": "Zwemles Volwassen",
-      "bassin": "Wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
       "id": "4e30f231736464042b",
@@ -6854,28 +6895,16 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
     },
     {
-      "id": "8d8c4a9ca5e5fc497c",
-      "poolId": "rozenburcht",
+      "id": "2ccce5ed137e6a30e7",
+      "poolId": "wilgenring",
       "date": "2026-12-22",
-      "start": "14:45",
-      "end": "15:45",
-      "title": "Zwemles A Kleine groep",
-      "bassin": "Wedstrijdbad",
+      "start": "15:15",
+      "end": "18:15",
+      "title": "Vakantiezwemles",
+      "bassin": "Alle baden",
       "category": "Zwemles",
       "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
-      "id": "24f5c71a5ac6a344c8",
-      "poolId": "west",
-      "date": "2026-12-22",
-      "start": "15:30",
-      "end": "18:45",
-      "title": "Zwemles ABC",
-      "bassin": "Gehele accommodatie",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
       "id": "b4f9fddc65daae4601",
@@ -6890,18 +6919,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
     },
     {
-      "id": "3cd9eddcbe804360e4",
-      "poolId": "rozenburcht",
-      "date": "2026-12-22",
-      "start": "15:45",
-      "end": "18:00",
-      "title": "Zwemles ABC",
-      "bassin": "Wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
       "id": "c93d1c3af497c5a6d8",
       "poolId": "ijsselmonde",
       "date": "2026-12-22",
@@ -6914,6 +6931,18 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
+      "id": "8acc5c86ddba0063fe",
+      "poolId": "rozenburcht",
+      "date": "2026-12-22",
+      "start": "18:00",
+      "end": "20:00",
+      "title": "Banenzwemmen",
+      "bassin": "Wedstrijdbad",
+      "category": "Banenzwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
+    },
+    {
       "id": "8db429c5507a096e6b",
       "poolId": "ijsselmonde",
       "date": "2026-12-22",
@@ -6921,18 +6950,6 @@
       "end": "19:15",
       "title": "Zwemvaardigheid 1, 2 of 3",
       "bassin": "Wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
-    },
-    {
-      "id": "9c07e992a1418eecfb",
-      "poolId": "ijsselmonde",
-      "date": "2026-12-22",
-      "start": "18:30",
-      "end": "19:15",
-      "title": "Zwemvaardigheid 1, 2 of 3",
-      "bassin": "Wedstrijd- en instructiebad",
       "category": "Zwemles",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
@@ -7010,30 +7027,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
     },
     {
-      "id": "a9f1d37d396c91487d",
-      "poolId": "rozenburcht",
-      "date": "2026-12-22",
-      "start": "20:00",
-      "end": "20:45",
-      "title": "Floatfit",
-      "bassin": "Wedstrijdbad",
-      "category": "Aquasport",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
-      "id": "bf78dac67cb3971c71",
-      "poolId": "west",
-      "date": "2026-12-22",
-      "start": "20:00",
-      "end": "21:00",
-      "title": "Banenzwemmen (2 banen)",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
       "id": "ce68ada67225673aa3",
       "poolId": "ijsselmonde",
       "date": "2026-12-22",
@@ -7046,11 +7039,23 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "060183d499d81d0eba",
+      "id": "f40fc489eec12869a3",
+      "poolId": "wilgenring",
+      "date": "2026-12-22",
+      "start": "20:00",
+      "end": "22:00",
+      "title": "Banenzwemmen",
+      "bassin": "Wedstrijdbad",
+      "category": "Banenzwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+    },
+    {
+      "id": "6f8a7400d898649544",
       "poolId": "rozenburcht",
       "date": "2026-12-22",
-      "start": "20:45",
-      "end": "21:30",
+      "start": "20:15",
+      "end": "21:00",
       "title": "Aquajoggen",
       "bassin": "Wedstrijdbad",
       "category": "Aquasport",
@@ -7082,42 +7087,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
     },
     {
-      "id": "adecd0652807fa5d41",
-      "poolId": "west",
-      "date": "2026-12-22",
-      "start": "21:00",
-      "end": "22:00",
-      "title": "Banenzwemmen (2 banen)",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "07981d5d9149f62b1a",
-      "poolId": "rozenburcht",
-      "date": "2026-12-22",
-      "start": "21:30",
-      "end": "22:30",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
-      "id": "8a30379dcb2044c1e2",
-      "poolId": "wilgenring",
-      "date": "2026-12-22",
-      "start": "22:00",
-      "end": "23:00",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
       "id": "11603ddbfad7540df4",
       "poolId": "rozenburcht",
       "date": "2026-12-23",
@@ -7130,6 +7099,18 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
     },
     {
+      "id": "69205c5dc435828b0e",
+      "poolId": "wilgenring",
+      "date": "2026-12-23",
+      "start": "07:00",
+      "end": "08:30",
+      "title": "Banenzwemmen",
+      "bassin": "Wedstrijdbad",
+      "category": "Banenzwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+    },
+    {
       "id": "9bac40610b2ea24347",
       "poolId": "ijsselmonde",
       "date": "2026-12-23",
@@ -7140,18 +7121,6 @@
       "category": "Banenzwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
-    },
-    {
-      "id": "db3830ce3fe04c67cd",
-      "poolId": "wilgenring",
-      "date": "2026-12-23",
-      "start": "07:00",
-      "end": "08:45",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
       "id": "dc6c6b7bd11e63965c",
@@ -7178,6 +7147,18 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
     },
     {
+      "id": "1660e72eabf6876f83",
+      "poolId": "wilgenring",
+      "date": "2026-12-23",
+      "start": "08:45",
+      "end": "11:45",
+      "title": "Vakantiezwemles",
+      "bassin": "Alle baden",
+      "category": "Zwemles",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+    },
+    {
       "id": "4f2c56389bdd685d73",
       "poolId": "west",
       "date": "2026-12-23",
@@ -7188,18 +7169,6 @@
       "category": "Baby & peuter",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "5733dc3e2c9bdbc89a",
-      "poolId": "rozenburcht",
-      "date": "2026-12-23",
-      "start": "09:00",
-      "end": "11:00",
-      "title": "Schoolzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
     },
     {
       "id": "6e9c144ed289793304",
@@ -7286,76 +7255,16 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "1265e8337dffc84ad7",
+      "id": "bde48347b78775dfd7",
       "poolId": "west",
       "date": "2026-12-23",
       "start": "10:00",
-      "end": "11:00",
-      "title": "Banenzwemmen 55+",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "32a99c196e29b7064f",
-      "poolId": "west",
-      "date": "2026-12-23",
-      "start": "10:00",
-      "end": "10:45",
-      "title": "Fifty Fit",
-      "bassin": "Recreatiebad",
-      "category": "Aquasport",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "426f7fa8a1b89dd069",
-      "poolId": "wilgenring",
-      "date": "2026-12-23",
-      "start": "10:00",
-      "end": "12:00",
-      "title": "Vrijzwemmen (Recreatiebad)",
-      "bassin": "Recreatiebad, whirlpool, glijbaan",
-      "category": "Vrij zwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "8721adc9c1455f26e7",
-      "poolId": "ijsselmonde",
-      "date": "2026-12-23",
-      "start": "10:00",
-      "end": "10:45",
-      "title": "Zwemles 60+",
-      "bassin": "Wedstrijd- en instructiebad",
+      "end": "11:30",
+      "title": "Vakantiezwemles",
+      "bassin": "Gehele accommodatie",
       "category": "Zwemles",
       "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
-    },
-    {
-      "id": "8cffd0128c1d116a16",
-      "poolId": "wilgenring",
-      "date": "2026-12-23",
-      "start": "10:00",
-      "end": "10:30",
-      "title": "Baby- en Peuter zwemles 2 tot 3 jaar",
-      "bassin": "Instructiebad",
-      "category": "Baby & peuter",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "09670f3831f79cec0a",
-      "poolId": "wilgenring",
-      "date": "2026-12-23",
-      "start": "10:30",
-      "end": "11:00",
-      "title": "Baby- en Peuter zwemles 3 tot 4 jaar",
-      "bassin": "Instructiebad",
-      "category": "Baby & peuter",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "900d4080427c186eda",
@@ -7406,6 +7315,18 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
     },
     {
+      "id": "08f2a3748b4c50371c",
+      "poolId": "wilgenring",
+      "date": "2026-12-23",
+      "start": "12:00",
+      "end": "13:00",
+      "title": "Banenzwemmen",
+      "bassin": "Wedstrijdbad",
+      "category": "Banenzwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+    },
+    {
       "id": "23e3c2324771f0e098",
       "poolId": "ijsselmonde",
       "date": "2026-12-23",
@@ -7418,62 +7339,26 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "4273fc24b1f2b1ba77",
-      "poolId": "wilgenring",
-      "date": "2026-12-23",
-      "start": "12:00",
-      "end": "12:55",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "6321f6986e6f16a94d",
+      "id": "e61e96257d970a3d58",
       "poolId": "west",
       "date": "2026-12-23",
       "start": "12:00",
-      "end": "13:00",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "382805c50f74318bed",
-      "poolId": "west",
-      "date": "2026-12-23",
-      "start": "13:00",
-      "end": "18:15",
-      "title": "Zwemles ABC",
+      "end": "15:15",
+      "title": "Vrijzwemmen",
       "bassin": "Gehele accommodatie",
-      "category": "Zwemles",
+      "category": "Vrij zwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
-      "id": "b09872183859d96dd0",
-      "poolId": "west",
-      "date": "2026-12-23",
-      "start": "13:00",
-      "end": "13:30",
-      "title": "Zwemles Kleine groep",
-      "bassin": "Gehele accommodatie",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "d10c9b19fba5a993a4",
+      "id": "1eda72a7527c8e55da",
       "poolId": "wilgenring",
       "date": "2026-12-23",
-      "start": "13:00",
-      "end": "17:45",
-      "title": "Zwemles ABC",
-      "bassin": "Instructiebad en wedstrijdbad",
-      "category": "Zwemles",
+      "start": "13:15",
+      "end": "16:00",
+      "title": "Gezinszwemmen",
+      "bassin": "Alle baden",
+      "category": "Vrij zwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
@@ -7490,12 +7375,12 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "40325bb64994bc766f",
+      "id": "7411eb1a0e29caf39c",
       "poolId": "rozenburcht",
       "date": "2026-12-23",
       "start": "13:45",
-      "end": "17:45",
-      "title": "Zwemles ABC",
+      "end": "16:15",
+      "title": "Vakantiezwemles ABC",
       "bassin": "Wedstrijdbad",
       "category": "Zwemles",
       "kind": "dated",
@@ -7512,18 +7397,6 @@
       "category": "Banenzwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
-    },
-    {
-      "id": "6a2226d9871f941ba3",
-      "poolId": "wilgenring",
-      "date": "2026-12-23",
-      "start": "15:30",
-      "end": "16:15",
-      "title": "ABC Intensief",
-      "bassin": "Instructiebad en wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
       "id": "61668f770c5efee2b1",
@@ -7550,66 +7423,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-hoek-van-holland-hoekse-badje"
     },
     {
-      "id": "939527e85033de63c5",
-      "poolId": "rozenburcht",
-      "date": "2026-12-23",
-      "start": "16:15",
-      "end": "17:00",
-      "title": "Zeemeerminzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Overig",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
-      "id": "da1a9aacbe9ce3ba80",
-      "poolId": "wilgenring",
-      "date": "2026-12-23",
-      "start": "16:15",
-      "end": "17:00",
-      "title": "Zwemvaardigheid 1, 2 of 3",
-      "bassin": "Wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "aa793e3e73c8d58c26",
-      "poolId": "west",
-      "date": "2026-12-23",
-      "start": "16:45",
-      "end": "17:30",
-      "title": "Zwemvaardigheid 1, 2 of 3",
-      "bassin": "Gehele accommodatie",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "dfd89c0831f0076a15",
-      "poolId": "west",
-      "date": "2026-12-23",
-      "start": "16:45",
-      "end": "17:30",
-      "title": "Snorkelen 1, 2 of 3",
-      "bassin": "Wedstrijdbad",
-      "category": "Overig",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "6705f70064f0d37d2a",
-      "poolId": "west",
-      "date": "2026-12-23",
-      "start": "17:30",
-      "end": "18:15",
-      "title": "Zwemvaardigheid 1, 2 of 3",
-      "bassin": "Gehele accommodatie",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
       "id": "9227030c1d862a3e64",
       "poolId": "rozenburcht",
       "date": "2026-12-23",
@@ -7620,18 +7433,6 @@
       "category": "Aquasport",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
-      "id": "7044352eb19e91d5f6",
-      "poolId": "west",
-      "date": "2026-12-23",
-      "start": "18:15",
-      "end": "19:15",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "ebf47564a88df6af14",
@@ -7656,18 +7457,6 @@
       "category": "Banenzwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-hoek-van-holland-hoekse-badje"
-    },
-    {
-      "id": "ad75d2853c1a464ce2",
-      "poolId": "west",
-      "date": "2026-12-23",
-      "start": "19:15",
-      "end": "20:45",
-      "title": "Zwemles Volwassenen",
-      "bassin": "Gehele accommodatie",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "0873270b0fef3fe29d",
@@ -7754,18 +7543,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
     },
     {
-      "id": "8b623cf88411486e33",
-      "poolId": "west",
-      "date": "2026-12-24",
-      "start": "07:00",
-      "end": "08:30",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
       "id": "e2cb190a9d5d8c0c3a",
       "poolId": "zwemcentrum",
       "date": "2026-12-24",
@@ -7778,28 +7555,16 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
     },
     {
-      "id": "e90d04e1246bd7a6a7",
-      "poolId": "rozenburcht",
+      "id": "e9cab462526a8f90e4",
+      "poolId": "ijsselmonde",
       "date": "2026-12-24",
       "start": "07:00",
-      "end": "08:15",
+      "end": "08:30",
       "title": "Banenzwemmen",
       "bassin": "Wedstrijdbad",
       "category": "Banenzwemmen",
       "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
-      "id": "52b2b4cce4a617637e",
-      "poolId": "rozenburcht",
-      "date": "2026-12-24",
-      "start": "07:15",
-      "end": "08:15",
-      "title": "SWIMR",
-      "bassin": "Wedstrijdbad",
-      "category": "Aquasport",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
       "id": "ced7809d8728bd34aa",
@@ -7814,16 +7579,16 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
     },
     {
-      "id": "acb1daf67a33b642a4",
-      "poolId": "rozenburcht",
+      "id": "215d2ce8582ff4ed5d",
+      "poolId": "wilgenring",
       "date": "2026-12-24",
-      "start": "08:30",
-      "end": "09:30",
-      "title": "SwimExperience Scholen",
-      "bassin": "Wedstrijdbad",
-      "category": "Overig",
+      "start": "08:45",
+      "end": "11:45",
+      "title": "Vakantiezwemles",
+      "bassin": "Alle baden",
+      "category": "Zwemles",
       "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
       "id": "3548ab38c1ca95ac4d",
@@ -7862,28 +7627,16 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
     },
     {
-      "id": "aaca2a0b5fa9cb0573",
-      "poolId": "rozenburcht",
+      "id": "075eab07f840a0faef",
+      "poolId": "west",
       "date": "2026-12-24",
-      "start": "09:45",
-      "end": "12:00",
+      "start": "10:00",
+      "end": "11:00",
       "title": "Banenzwemmen",
       "bassin": "Wedstrijdbad",
       "category": "Banenzwemmen",
       "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
-      "id": "f28a939c33052d9281",
-      "poolId": "rozenburcht",
-      "date": "2026-12-24",
-      "start": "09:45",
-      "end": "10:30",
-      "title": "Fifty Fit",
-      "bassin": "Wedstrijdbad",
-      "category": "Aquasport",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "fa7b37e49de3a68abf",
@@ -7908,6 +7661,18 @@
       "category": "Zwemles",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
+    },
+    {
+      "id": "00d5e27606fd4c8b23",
+      "poolId": "west",
+      "date": "2026-12-24",
+      "start": "11:30",
+      "end": "13:30",
+      "title": "Vrijzwemmen Moeder & Kind (jongens tot en met 7 jaar)",
+      "bassin": "Gehele accommodatie",
+      "category": "Vrij zwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "2a670da7a84dd0e000",
@@ -7958,35 +7723,11 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "3af01764315da56f9e",
-      "poolId": "rozenburcht",
-      "date": "2026-12-24",
-      "start": "12:00",
-      "end": "14:00",
-      "title": "SwimExperience Scholen",
-      "bassin": "Wedstrijdbad",
-      "category": "Overig",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
-      "id": "42a76719dfb64d65c6",
-      "poolId": "west",
-      "date": "2026-12-24",
-      "start": "12:00",
-      "end": "13:00",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "64e2d54bd95881cf64",
+      "id": "54553462ed07dc62dc",
       "poolId": "wilgenring",
       "date": "2026-12-24",
       "start": "12:00",
-      "end": "12:55",
+      "end": "13:00",
       "title": "Banenzwemmen",
       "bassin": "Wedstrijdbad",
       "category": "Banenzwemmen",
@@ -8006,6 +7747,30 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
+      "id": "d46d73001e11210ee4",
+      "poolId": "wilgenring",
+      "date": "2026-12-24",
+      "start": "13:15",
+      "end": "15:30",
+      "title": "Gezinszwemmen",
+      "bassin": "Alle baden",
+      "category": "Vrij zwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+    },
+    {
+      "id": "7c97e322a12bbfd87b",
+      "poolId": "west",
+      "date": "2026-12-24",
+      "start": "14:00",
+      "end": "16:00",
+      "title": "Vrijzwemmen Dames 18+",
+      "bassin": "Gehele accommodatie",
+      "category": "Vrij zwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
+    },
+    {
       "id": "a9507c224c4d4a2a00",
       "poolId": "feijenoord",
       "date": "2026-12-24",
@@ -8016,54 +7781,6 @@
       "category": "Banenzwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
-    },
-    {
-      "id": "ad3f290d58a151bd0e",
-      "poolId": "rozenburcht",
-      "date": "2026-12-24",
-      "start": "14:30",
-      "end": "17:45",
-      "title": "Zwemles ABC",
-      "bassin": "Wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
-      "id": "02914955cc297704df",
-      "poolId": "west",
-      "date": "2026-12-24",
-      "start": "15:00",
-      "end": "18:15",
-      "title": "Zwemles ABC",
-      "bassin": "Gehele accommodatie",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "c4326c36a90d60b595",
-      "poolId": "wilgenring",
-      "date": "2026-12-24",
-      "start": "15:00",
-      "end": "15:30",
-      "title": "Zwemles Kleine groep",
-      "bassin": "Instructiebad en wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "6a0f0bc5e0a62d14c4",
-      "poolId": "wilgenring",
-      "date": "2026-12-24",
-      "start": "15:30",
-      "end": "17:45",
-      "title": "Zwemles ABC",
-      "bassin": "Instructiebad en wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
       "id": "e1b47aeaf0589cee1e",
@@ -8090,42 +7807,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "f652be80085b532948",
-      "poolId": "wilgenring",
-      "date": "2026-12-24",
-      "start": "16:15",
-      "end": "17:00",
-      "title": "Zwemvaardigheid 1, 2 of 3",
-      "bassin": "Wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "338bda5b0dbee82ce2",
-      "poolId": "west",
-      "date": "2026-12-24",
-      "start": "17:30",
-      "end": "18:15",
-      "title": "Zwemvaardigheid 1, 2 of 3",
-      "bassin": "Wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "b054947bdd22f6b242",
-      "poolId": "west",
-      "date": "2026-12-24",
-      "start": "18:45",
-      "end": "20:15",
-      "title": "Vrijzwemmen Moeder & Kind (jongens tot en met 7 jaar)",
-      "bassin": "Gehele accommodatie",
-      "category": "Vrij zwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
       "id": "3fdfde72882e79accc",
       "poolId": "ijsselmonde",
       "date": "2026-12-24",
@@ -8150,54 +7831,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "66f74b5b10cb2e8a70",
-      "poolId": "wilgenring",
-      "date": "2026-12-24",
-      "start": "19:00",
-      "end": "19:45",
-      "title": "Aquarobics",
-      "bassin": "Recreatiebad",
-      "category": "Aquasport",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "71635338878e4d72df",
-      "poolId": "rozenburcht",
-      "date": "2026-12-24",
-      "start": "19:45",
-      "end": "20:45",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
-      "id": "19d87644deb0d66a35",
-      "poolId": "west",
-      "date": "2026-12-24",
-      "start": "20:45",
-      "end": "22:15",
-      "title": "Vrijzwemmen Dames 18+",
-      "bassin": "Gehele accommodatie",
-      "category": "Vrij zwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "dce5c35bf84874b509",
-      "poolId": "wilgenring",
-      "date": "2026-12-24",
-      "start": "22:00",
-      "end": "23:00",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
       "id": "480cdbc70f82855e5d",
       "poolId": "feijenoord",
       "date": "2026-12-25",
@@ -8210,28 +7843,16 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
     },
     {
-      "id": "24e36d3240cdd5fc5c",
+      "id": "0fc0f93038409a4d1b",
       "poolId": "wilgenring",
       "date": "2026-12-25",
       "start": "07:00",
-      "end": "08:15",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
+      "end": "22:00",
+      "title": "Gesloten (1e Kerstdag)",
+      "bassin": "Alle baden",
+      "category": "Overig",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "3330938f2cb523d221",
-      "poolId": "rozenburcht",
-      "date": "2026-12-25",
-      "start": "07:00",
-      "end": "10:00",
-      "title": "SWIMR",
-      "bassin": "Wedstrijdbad",
-      "category": "Aquasport",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
     },
     {
       "id": "e3028a1b390feb8372",
@@ -8258,40 +7879,16 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "b66f75e18a92500fe1",
-      "poolId": "rozenburcht",
-      "date": "2026-12-25",
-      "start": "08:30",
-      "end": "09:30",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
-      "id": "69b86024bab6ed040a",
-      "poolId": "rozenburcht",
+      "id": "4bb019816c1150638c",
+      "poolId": "west",
       "date": "2026-12-25",
       "start": "10:00",
-      "end": "13:15",
-      "title": "Schoolzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Zwemles",
+      "end": "12:00",
+      "title": "Gezinszwemmen",
+      "bassin": "Gehele accommodatie",
+      "category": "Vrij zwemmen",
       "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
-      "id": "9c52f88f3e5ed172e8",
-      "poolId": "wilgenring",
-      "date": "2026-12-25",
-      "start": "12:00",
-      "end": "12:55",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "b3d6c6a74f5d5e2fff",
@@ -8330,42 +7927,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "1619a038b880ecea98",
-      "poolId": "wilgenring",
-      "date": "2026-12-25",
-      "start": "15:00",
-      "end": "16:00",
-      "title": "Zwemles Kleine groep",
-      "bassin": "Instructiebad en wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "fb0efe461f7f4dff89",
-      "poolId": "west",
-      "date": "2026-12-25",
-      "start": "15:15",
-      "end": "17:30",
-      "title": "Zwemles ABC",
-      "bassin": "Gehele accommodatie",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "7b1c4cb23da6ef5101",
-      "poolId": "wilgenring",
-      "date": "2026-12-25",
-      "start": "16:00",
-      "end": "18:15",
-      "title": "Zwemles ABC",
-      "bassin": "Instructiebad en wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
       "id": "8564c6f34ce8e9a750",
       "poolId": "feijenoord",
       "date": "2026-12-26",
@@ -8378,16 +7939,16 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
     },
     {
-      "id": "58d67c88766326a11f",
-      "poolId": "rozenburcht",
+      "id": "83cbc8e0dab08d538b",
+      "poolId": "west",
       "date": "2026-12-26",
-      "start": "07:00",
-      "end": "10:00",
-      "title": "SWIMR",
-      "bassin": "Wedstrijdbad",
-      "category": "Aquasport",
+      "start": "00:01",
+      "end": "23:59",
+      "title": "Gesloten (2e Kerstdag)",
+      "bassin": "Gehele accommodatie",
+      "category": "Overig",
       "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "8d67b2b18f7a974411",
@@ -8414,30 +7975,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "8302a429506af7af3b",
-      "poolId": "wilgenring",
-      "date": "2026-12-26",
-      "start": "08:15",
-      "end": "13:45",
-      "title": "Zwemles ABC",
-      "bassin": "Instructiebad en wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "1f593311afb5f15983",
-      "poolId": "west",
-      "date": "2026-12-26",
-      "start": "08:30",
-      "end": "12:45",
-      "title": "Zwemles ABC",
-      "bassin": "Gehele accommodatie",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
       "id": "4b18c493504b3e766e",
       "poolId": "ijsselmonde",
       "date": "2026-12-26",
@@ -8450,30 +7987,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "0fb7d190e36a149db0",
-      "poolId": "wilgenring",
-      "date": "2026-12-26",
-      "start": "09:00",
-      "end": "09:30",
-      "title": "Zwemles Kleine groep",
-      "bassin": "Instructiebad en wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "3a363b3ab1d0db03a8",
-      "poolId": "rozenburcht",
-      "date": "2026-12-26",
-      "start": "09:00",
-      "end": "10:00",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
       "id": "6746bc342ecfbd942f",
       "poolId": "zwemcentrum",
       "date": "2026-12-26",
@@ -8484,6 +7997,18 @@
       "category": "Banenzwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
+    },
+    {
+      "id": "7689b28ab025e6d77a",
+      "poolId": "wilgenring",
+      "date": "2026-12-26",
+      "start": "09:00",
+      "end": "12:00",
+      "title": "Gezinszwemmen",
+      "bassin": "Alle baden",
+      "category": "Vrij zwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
       "id": "cfcdf85a107f999c49",
@@ -8510,30 +8035,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-hoek-van-holland-hoekse-badje"
     },
     {
-      "id": "83b365a1927e9b0ca1",
-      "poolId": "wilgenring",
-      "date": "2026-12-26",
-      "start": "10:15",
-      "end": "11:00",
-      "title": "ABC Intensief",
-      "bassin": "Instructiebad en wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
-    },
-    {
-      "id": "a94f3cea5e106e59c0",
-      "poolId": "rozenburcht",
-      "date": "2026-12-26",
-      "start": "10:15",
-      "end": "13:30",
-      "title": "Zwemles ABC",
-      "bassin": "Wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
       "id": "aaa3a131ee4df2b942",
       "poolId": "hoek",
       "date": "2026-12-26",
@@ -8544,30 +8045,6 @@
       "category": "Overig",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-hoek-van-holland-hoekse-badje"
-    },
-    {
-      "id": "6db5fe7ffcbcb1c4f6",
-      "poolId": "west",
-      "date": "2026-12-26",
-      "start": "12:45",
-      "end": "13:15",
-      "title": "Zwemles Kleine groep",
-      "bassin": "Gehele accommodatie",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "000c9ba2556f9f16e1",
-      "poolId": "west",
-      "date": "2026-12-26",
-      "start": "13:30",
-      "end": "14:30",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "3ab3a53e26152a81ab",
@@ -8594,18 +8071,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
     },
     {
-      "id": "5ef4c24b3c8902cdcc",
-      "poolId": "west",
-      "date": "2026-12-27",
-      "start": "08:30",
-      "end": "09:00",
-      "title": "Baby- en Peuterzwemmen 0 tot 2 jaar",
-      "bassin": "Recreatiebad",
-      "category": "Baby & peuter",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
       "id": "c6617c48f16e15e07d",
       "poolId": "wilgenring",
       "date": "2026-12-27",
@@ -8628,18 +8093,6 @@
       "category": "Banenzwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
-    },
-    {
-      "id": "2653fdfb5ddef3a35b",
-      "poolId": "west",
-      "date": "2026-12-27",
-      "start": "09:00",
-      "end": "09:30",
-      "title": "Baby- en Peuterzwemmen 0 tot 2 jaar",
-      "bassin": "Recreatiebad",
-      "category": "Baby & peuter",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "8f94610450ea0e45f4",
@@ -8714,30 +8167,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "ecf93fa45c24f943b7",
-      "poolId": "west",
-      "date": "2026-12-27",
-      "start": "09:30",
-      "end": "10:00",
-      "title": "Baby- en Peuterzwemmen 2 tot 4 jaar",
-      "bassin": "Recreatiebad",
-      "category": "Baby & peuter",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "6828cc0b9c618ab712",
-      "poolId": "west",
-      "date": "2026-12-27",
-      "start": "10:00",
-      "end": "12:00",
-      "title": "Gezinszwemmen",
-      "bassin": "Gehele accommodatie",
-      "category": "Vrij zwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
       "id": "86bbf95dbb32d78737",
       "poolId": "zwemcentrum",
       "date": "2026-12-27",
@@ -8786,12 +8215,12 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
-      "id": "a250185210d5de2cd1",
+      "id": "72685645b5b6ec5efd",
       "poolId": "rozenburcht",
       "date": "2026-12-27",
       "start": "10:15",
-      "end": "10:45",
-      "title": "Zwemles Volwassenen",
+      "end": "11:45",
+      "title": "Vakantiezwemles ABC",
       "bassin": "Wedstrijdbad",
       "category": "Zwemles",
       "kind": "dated",
@@ -8822,18 +8251,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "94bbd292249d71141e",
-      "poolId": "rozenburcht",
-      "date": "2026-12-27",
-      "start": "10:45",
-      "end": "12:15",
-      "title": "Zwemles ABC",
-      "bassin": "Wedstrijdbad",
-      "category": "Zwemles",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
       "id": "c51473ba5b5879d399",
       "poolId": "wilgenring",
       "date": "2026-12-27",
@@ -8858,18 +8275,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "2b6dd04d5dbedd0ae0",
-      "poolId": "west",
-      "date": "2026-12-27",
-      "start": "12:00",
-      "end": "13:00",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
       "id": "6a3d3c63b3d428545f",
       "poolId": "hoek",
       "date": "2026-12-27",
@@ -8892,18 +8297,6 @@
       "category": "Vrij zwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
-      "id": "0777951d079b51c59b",
-      "poolId": "west",
-      "date": "2026-12-27",
-      "start": "13:00",
-      "end": "15:00",
-      "title": "Vrijzwemmen",
-      "bassin": "Gehele accommodatie",
-      "category": "Vrij zwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
       "id": "bd2b1f7ac6fb9a7ea2",
