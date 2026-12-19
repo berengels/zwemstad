@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T19:06:05.776Z",
-  "attemptedAt": "2026-12-19T19:06:05.776Z",
+  "generatedAt": "2026-12-19T23:51:31.642Z",
+  "attemptedAt": "2026-12-19T23:51:31.642Z",
   "timezone": "Europe/Amsterdam",
   "registrySource": "https://www.rotterdamzwemt.nl/",
   "sources": [
@@ -16,7 +16,7 @@
       "poolId": "feijenoord",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-19T19:06:05.776Z",
+      "checkedAt": "2026-12-19T23:51:31.642Z",
       "count": 59,
       "message": "Gedateerd bronrooster"
     },
@@ -24,7 +24,7 @@
       "poolId": "hoek",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-19T19:06:05.776Z",
+      "checkedAt": "2026-12-19T23:51:31.642Z",
       "count": 27,
       "message": "Gedateerd bronrooster"
     },
@@ -47,7 +47,7 @@
         "2026-12-26",
         "2026-12-27"
       ],
-      "checkedAt": "2026-12-19T19:06:05.776Z",
+      "checkedAt": "2026-12-19T23:51:31.642Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -55,7 +55,7 @@
       "poolId": "ijsselmonde",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-19T19:06:05.776Z",
+      "checkedAt": "2026-12-19T23:51:31.642Z",
       "count": 68,
       "message": "Gedateerd bronrooster"
     },
@@ -63,7 +63,7 @@
       "poolId": "oostelijk",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-19T19:06:05.776Z",
+      "checkedAt": "2026-12-19T23:51:31.642Z",
       "count": 50,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -71,7 +71,7 @@
       "poolId": "oostervant",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-19T19:06:05.776Z",
+      "checkedAt": "2026-12-19T23:51:31.642Z",
       "count": 66,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -92,7 +92,7 @@
         "2026-12-26",
         "2026-12-27"
       ],
-      "checkedAt": "2026-12-19T19:06:05.776Z",
+      "checkedAt": "2026-12-19T23:51:31.642Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 12 dagen in het bronrooster"
     },
@@ -115,7 +115,7 @@
         "2026-12-26",
         "2026-12-27"
       ],
-      "checkedAt": "2026-12-19T19:06:05.776Z",
+      "checkedAt": "2026-12-19T23:51:31.642Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -126,7 +126,7 @@
         "2026-12-25",
         "2026-12-26"
       ],
-      "checkedAt": "2026-12-19T19:06:05.776Z",
+      "checkedAt": "2026-12-19T23:51:31.642Z",
       "count": 62,
       "message": "Gedateerd bronrooster"
     },
@@ -134,7 +134,7 @@
       "poolId": "vanmaanen",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-19T19:06:05.776Z",
+      "checkedAt": "2026-12-19T23:51:31.642Z",
       "count": 49,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -144,7 +144,7 @@
       "closedDates": [
         "2026-12-27"
       ],
-      "checkedAt": "2026-12-19T19:06:05.776Z",
+      "checkedAt": "2026-12-19T23:51:31.642Z",
       "count": 56,
       "message": "Gedateerd bronrooster"
     },
@@ -152,7 +152,7 @@
       "poolId": "wilgenring",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-19T19:06:05.776Z",
+      "checkedAt": "2026-12-19T23:51:31.642Z",
       "count": 82,
       "message": "Gedateerd bronrooster"
     },
@@ -160,7 +160,7 @@
       "poolId": "zevenkamp",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-19T19:06:05.776Z",
+      "checkedAt": "2026-12-19T23:51:31.642Z",
       "count": 51,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -168,7 +168,7 @@
       "poolId": "zwemcentrum",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-19T19:06:05.776Z",
+      "checkedAt": "2026-12-19T23:51:31.642Z",
       "count": 88,
       "message": "Gedateerd bronrooster"
     }
@@ -2827,42 +2827,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "d70433e7a032f30355",
-      "poolId": "zevenkamp",
-      "date": "2026-12-19",
-      "start": "08:00",
-      "end": "11:45",
-      "title": "Zwemles Zwem-ABC",
-      "bassin": "",
-      "category": "Zwemles",
-      "kind": "weekly",
-      "sourceUrl": "https://zevenkampsering.sportfondsen.nl/tijden-tarieven/"
-    },
-    {
-      "id": "0fa65230ad78fae35c",
-      "poolId": "vanmaanen",
-      "date": "2026-12-19",
-      "start": "08:15",
-      "end": "09:15",
-      "title": "Baby- en peuterzwemmen",
-      "bassin": "",
-      "category": "Baby & peuter",
-      "kind": "weekly",
-      "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
-    },
-    {
-      "id": "26c67faee3463f343f",
-      "poolId": "oostelijk",
-      "date": "2026-12-19",
-      "start": "08:15",
-      "end": "09:00",
-      "title": "Zwemles Zwem-ABC",
-      "bassin": "",
-      "category": "Zwemles",
-      "kind": "weekly",
-      "sourceUrl": "https://oostelijkzwembad.sportfondsen.nl/tijden-tarieven/"
-    },
-    {
       "id": "4332ecb1fa87fc37e9",
       "poolId": "wilgenring",
       "date": "2026-12-19",
@@ -2911,18 +2875,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
-      "id": "b2bd99bacb2d585ffd",
-      "poolId": "vanmaanen",
-      "date": "2026-12-19",
-      "start": "08:45",
-      "end": "09:30",
-      "title": "Zwemles Zwem-ABC",
-      "bassin": "",
-      "category": "Zwemles",
-      "kind": "weekly",
-      "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
-    },
-    {
       "id": "4cad761341abd9e7bc",
       "poolId": "zwemcentrum",
       "date": "2026-12-19",
@@ -2947,18 +2899,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
     },
     {
-      "id": "75f955326ee0c5527a",
-      "poolId": "oostervant",
-      "date": "2026-12-19",
-      "start": "09:00",
-      "end": "09:45",
-      "title": "Zwemles zwem-ABC",
-      "bassin": "",
-      "category": "Zwemles",
-      "kind": "weekly",
-      "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
-    },
-    {
       "id": "848474ddfc7158e92b",
       "poolId": "rozenburcht",
       "date": "2026-12-19",
@@ -2969,18 +2909,6 @@
       "category": "Banenzwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-rozenburcht"
-    },
-    {
-      "id": "b2be70b48b3a292792",
-      "poolId": "oostelijk",
-      "date": "2026-12-19",
-      "start": "09:00",
-      "end": "09:45",
-      "title": "Zwemles Zwem-ABC",
-      "bassin": "",
-      "category": "Zwemles",
-      "kind": "weekly",
-      "sourceUrl": "https://oostelijkzwembad.sportfondsen.nl/tijden-tarieven/"
     },
     {
       "id": "bd70f52ff828d5e4ef",
@@ -3007,54 +2935,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
     },
     {
-      "id": "c4c3c640d4e3a5a665",
-      "poolId": "vanmaanen",
-      "date": "2026-12-19",
-      "start": "09:30",
-      "end": "10:15",
-      "title": "Zwemles Zwem-ABC",
-      "bassin": "",
-      "category": "Zwemles",
-      "kind": "weekly",
-      "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
-    },
-    {
-      "id": "e1c135a854990af691",
-      "poolId": "oostervant",
-      "date": "2026-12-19",
-      "start": "09:45",
-      "end": "10:30",
-      "title": "Zwemles zwem-ABC",
-      "bassin": "",
-      "category": "Zwemles",
-      "kind": "weekly",
-      "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
-    },
-    {
-      "id": "ea43276c28c7bf3d54",
-      "poolId": "oostelijk",
-      "date": "2026-12-19",
-      "start": "09:45",
-      "end": "10:30",
-      "title": "Zwemles Zwem-ABC",
-      "bassin": "",
-      "category": "Zwemles",
-      "kind": "weekly",
-      "sourceUrl": "https://oostelijkzwembad.sportfondsen.nl/tijden-tarieven/"
-    },
-    {
-      "id": "600817ceeb22958259",
-      "poolId": "vanmaanen",
-      "date": "2026-12-19",
-      "start": "10:15",
-      "end": "11:00",
-      "title": "Zwemles Zwem-ABC",
-      "bassin": "",
-      "category": "Zwemles",
-      "kind": "weekly",
-      "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
-    },
-    {
       "id": "ad3920e0a07eb2537f",
       "poolId": "rozenburcht",
       "date": "2026-12-19",
@@ -3079,30 +2959,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
     },
     {
-      "id": "83a8ff9f42ac772f97",
-      "poolId": "oostelijk",
-      "date": "2026-12-19",
-      "start": "10:30",
-      "end": "11:15",
-      "title": "Zwemles Zwem-ABC",
-      "bassin": "",
-      "category": "Zwemles",
-      "kind": "weekly",
-      "sourceUrl": "https://oostelijkzwembad.sportfondsen.nl/tijden-tarieven/"
-    },
-    {
-      "id": "884888015f2a3396fd",
-      "poolId": "oostervant",
-      "date": "2026-12-19",
-      "start": "10:30",
-      "end": "11:15",
-      "title": "Zwemles zwem-ABC",
-      "bassin": "",
-      "category": "Zwemles",
-      "kind": "weekly",
-      "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
-    },
-    {
       "id": "64ba6c2ef678aae5fa",
       "poolId": "zwemcentrum",
       "date": "2026-12-19",
@@ -3113,90 +2969,6 @@
       "category": "Aquasport",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
-    },
-    {
-      "id": "a21b1a584c78502d46",
-      "poolId": "vanmaanen",
-      "date": "2026-12-19",
-      "start": "11:00",
-      "end": "11:45",
-      "title": "Zwemles Zwem-ABC",
-      "bassin": "",
-      "category": "Zwemles",
-      "kind": "weekly",
-      "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
-    },
-    {
-      "id": "17a4b5af5a9c88f853",
-      "poolId": "oostervant",
-      "date": "2026-12-19",
-      "start": "11:15",
-      "end": "12:00",
-      "title": "Zwemles zwem-ABC",
-      "bassin": "",
-      "category": "Zwemles",
-      "kind": "weekly",
-      "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
-    },
-    {
-      "id": "97c507fa6843996233",
-      "poolId": "oostelijk",
-      "date": "2026-12-19",
-      "start": "11:15",
-      "end": "12:00",
-      "title": "Zwemles Zwem-ABC",
-      "bassin": "",
-      "category": "Zwemles",
-      "kind": "weekly",
-      "sourceUrl": "https://oostelijkzwembad.sportfondsen.nl/tijden-tarieven/"
-    },
-    {
-      "id": "a438d51d3df715a15e",
-      "poolId": "zevenkamp",
-      "date": "2026-12-19",
-      "start": "12:00",
-      "end": "14:00",
-      "title": "Vrijzwemmen",
-      "bassin": "",
-      "category": "Vrij zwemmen",
-      "kind": "weekly",
-      "sourceUrl": "https://zevenkampsering.sportfondsen.nl/tijden-tarieven/"
-    },
-    {
-      "id": "cbfd00274bdf3fcd5e",
-      "poolId": "oostervant",
-      "date": "2026-12-19",
-      "start": "12:00",
-      "end": "13:00",
-      "title": "Banenzwemmen",
-      "bassin": "",
-      "category": "Banenzwemmen",
-      "kind": "weekly",
-      "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
-    },
-    {
-      "id": "ed87696ad1ed1eaa54",
-      "poolId": "vanmaanen",
-      "date": "2026-12-19",
-      "start": "12:00",
-      "end": "13:00",
-      "title": "Banenzwemmen",
-      "bassin": "",
-      "category": "Banenzwemmen",
-      "kind": "weekly",
-      "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
-    },
-    {
-      "id": "fa909f225605de0535",
-      "poolId": "oostelijk",
-      "date": "2026-12-19",
-      "start": "12:00",
-      "end": "13:00",
-      "title": "Banenzwemmen",
-      "bassin": "",
-      "category": "Banenzwemmen",
-      "kind": "weekly",
-      "sourceUrl": "https://oostelijkzwembad.sportfondsen.nl/tijden-tarieven/"
     },
     {
       "id": "c1e7cd5d0d3e8fb99e",
@@ -3221,18 +2993,6 @@
       "category": "Banenzwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
-    },
-    {
-      "id": "91e2b066219626d0ce",
-      "poolId": "oostervant",
-      "date": "2026-12-19",
-      "start": "13:30",
-      "end": "14:00",
-      "title": "Zwemles voor volwassenen",
-      "bassin": "",
-      "category": "Zwemles",
-      "kind": "weekly",
-      "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
     },
     {
       "id": "020dbddd4807c173d4",
@@ -3269,18 +3029,6 @@
       "category": "Overig",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-hoek-van-holland-hoekse-badje"
-    },
-    {
-      "id": "489f10c062712ccfb5",
-      "poolId": "oostervant",
-      "date": "2026-12-19",
-      "start": "14:30",
-      "end": "16:00",
-      "title": "Moeder en kindzwemmen",
-      "bassin": "",
-      "category": "Overig",
-      "kind": "weekly",
-      "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
     },
     {
       "id": "b0362f37e18c615de2",
@@ -7747,6 +7495,54 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-west"
     },
     {
+      "id": "d6edff7ae3848832ac",
+      "poolId": "zevenkamp",
+      "date": "2026-12-26",
+      "start": "08:00",
+      "end": "11:45",
+      "title": "Zwemles Zwem-ABC",
+      "bassin": "",
+      "category": "Zwemles",
+      "kind": "weekly",
+      "sourceUrl": "https://zevenkampsering.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
+      "id": "107a8fdb30318c2e79",
+      "poolId": "vanmaanen",
+      "date": "2026-12-26",
+      "start": "08:15",
+      "end": "09:15",
+      "title": "Baby- en peuterzwemmen",
+      "bassin": "",
+      "category": "Baby & peuter",
+      "kind": "weekly",
+      "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
+      "id": "208ddc3f6088af8d6b",
+      "poolId": "oostelijk",
+      "date": "2026-12-26",
+      "start": "08:15",
+      "end": "09:00",
+      "title": "Zwemles Zwem-ABC",
+      "bassin": "",
+      "category": "Zwemles",
+      "kind": "weekly",
+      "sourceUrl": "https://oostelijkzwembad.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
+      "id": "f408e4cbcaf8be4b4d",
+      "poolId": "vanmaanen",
+      "date": "2026-12-26",
+      "start": "08:45",
+      "end": "09:30",
+      "title": "Zwemles Zwem-ABC",
+      "bassin": "",
+      "category": "Zwemles",
+      "kind": "weekly",
+      "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
       "id": "6746bc342ecfbd942f",
       "poolId": "zwemcentrum",
       "date": "2026-12-26",
@@ -7769,6 +7565,18 @@
       "category": "Vrij zwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-de-wilgenring"
+    },
+    {
+      "id": "acb5234d0bcf35097f",
+      "poolId": "oostelijk",
+      "date": "2026-12-26",
+      "start": "09:00",
+      "end": "09:45",
+      "title": "Zwemles Zwem-ABC",
+      "bassin": "",
+      "category": "Zwemles",
+      "kind": "weekly",
+      "sourceUrl": "https://oostelijkzwembad.sportfondsen.nl/tijden-tarieven/"
     },
     {
       "id": "cfcdf85a107f999c49",
@@ -7795,6 +7603,102 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-hoek-van-holland-hoekse-badje"
     },
     {
+      "id": "ed9570b55a5f65608c",
+      "poolId": "oostervant",
+      "date": "2026-12-26",
+      "start": "09:00",
+      "end": "09:45",
+      "title": "Zwemles zwem-ABC",
+      "bassin": "",
+      "category": "Zwemles",
+      "kind": "weekly",
+      "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
+    },
+    {
+      "id": "049264c00ff044d1b4",
+      "poolId": "vanmaanen",
+      "date": "2026-12-26",
+      "start": "09:30",
+      "end": "10:15",
+      "title": "Zwemles Zwem-ABC",
+      "bassin": "",
+      "category": "Zwemles",
+      "kind": "weekly",
+      "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
+      "id": "8422a460bcc3d0a3af",
+      "poolId": "oostelijk",
+      "date": "2026-12-26",
+      "start": "09:45",
+      "end": "10:30",
+      "title": "Zwemles Zwem-ABC",
+      "bassin": "",
+      "category": "Zwemles",
+      "kind": "weekly",
+      "sourceUrl": "https://oostelijkzwembad.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
+      "id": "af79f0a7c83dadc30e",
+      "poolId": "oostervant",
+      "date": "2026-12-26",
+      "start": "09:45",
+      "end": "10:30",
+      "title": "Zwemles zwem-ABC",
+      "bassin": "",
+      "category": "Zwemles",
+      "kind": "weekly",
+      "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
+    },
+    {
+      "id": "88f479b1d05aea4783",
+      "poolId": "vanmaanen",
+      "date": "2026-12-26",
+      "start": "10:15",
+      "end": "11:00",
+      "title": "Zwemles Zwem-ABC",
+      "bassin": "",
+      "category": "Zwemles",
+      "kind": "weekly",
+      "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
+      "id": "0fb0239815c5956a7d",
+      "poolId": "oostelijk",
+      "date": "2026-12-26",
+      "start": "10:30",
+      "end": "11:15",
+      "title": "Zwemles Zwem-ABC",
+      "bassin": "",
+      "category": "Zwemles",
+      "kind": "weekly",
+      "sourceUrl": "https://oostelijkzwembad.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
+      "id": "50e7bafbef87a7cd49",
+      "poolId": "oostervant",
+      "date": "2026-12-26",
+      "start": "10:30",
+      "end": "11:15",
+      "title": "Zwemles zwem-ABC",
+      "bassin": "",
+      "category": "Zwemles",
+      "kind": "weekly",
+      "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
+    },
+    {
+      "id": "2da78d9e17bf6e355b",
+      "poolId": "vanmaanen",
+      "date": "2026-12-26",
+      "start": "11:00",
+      "end": "11:45",
+      "title": "Zwemles Zwem-ABC",
+      "bassin": "",
+      "category": "Zwemles",
+      "kind": "weekly",
+      "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
       "id": "aaa3a131ee4df2b942",
       "poolId": "hoek",
       "date": "2026-12-26",
@@ -7805,6 +7709,102 @@
       "category": "Overig",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-hoek-van-holland-hoekse-badje"
+    },
+    {
+      "id": "2a296a6c14842f45d1",
+      "poolId": "oostelijk",
+      "date": "2026-12-26",
+      "start": "11:15",
+      "end": "12:00",
+      "title": "Zwemles Zwem-ABC",
+      "bassin": "",
+      "category": "Zwemles",
+      "kind": "weekly",
+      "sourceUrl": "https://oostelijkzwembad.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
+      "id": "9ed3918e8d52f3d714",
+      "poolId": "oostervant",
+      "date": "2026-12-26",
+      "start": "11:15",
+      "end": "12:00",
+      "title": "Zwemles zwem-ABC",
+      "bassin": "",
+      "category": "Zwemles",
+      "kind": "weekly",
+      "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
+    },
+    {
+      "id": "40887feac9288a4704",
+      "poolId": "oostelijk",
+      "date": "2026-12-26",
+      "start": "12:00",
+      "end": "13:00",
+      "title": "Banenzwemmen",
+      "bassin": "",
+      "category": "Banenzwemmen",
+      "kind": "weekly",
+      "sourceUrl": "https://oostelijkzwembad.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
+      "id": "514db0f61d28f8d80d",
+      "poolId": "vanmaanen",
+      "date": "2026-12-26",
+      "start": "12:00",
+      "end": "13:00",
+      "title": "Banenzwemmen",
+      "bassin": "",
+      "category": "Banenzwemmen",
+      "kind": "weekly",
+      "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
+      "id": "5edad35586c6471123",
+      "poolId": "oostervant",
+      "date": "2026-12-26",
+      "start": "12:00",
+      "end": "13:00",
+      "title": "Banenzwemmen",
+      "bassin": "",
+      "category": "Banenzwemmen",
+      "kind": "weekly",
+      "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
+    },
+    {
+      "id": "b331f7fb567511f678",
+      "poolId": "zevenkamp",
+      "date": "2026-12-26",
+      "start": "12:00",
+      "end": "14:00",
+      "title": "Vrijzwemmen",
+      "bassin": "",
+      "category": "Vrij zwemmen",
+      "kind": "weekly",
+      "sourceUrl": "https://zevenkampsering.sportfondsen.nl/tijden-tarieven/"
+    },
+    {
+      "id": "a96d174e1065730f55",
+      "poolId": "oostervant",
+      "date": "2026-12-26",
+      "start": "13:30",
+      "end": "14:00",
+      "title": "Zwemles voor volwassenen",
+      "bassin": "",
+      "category": "Zwemles",
+      "kind": "weekly",
+      "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
+    },
+    {
+      "id": "bd6858e35341866642",
+      "poolId": "oostervant",
+      "date": "2026-12-26",
+      "start": "14:30",
+      "end": "16:00",
+      "title": "Moeder en kindzwemmen",
+      "bassin": "",
+      "category": "Overig",
+      "kind": "weekly",
+      "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
     },
     {
       "id": "3ab3a53e26152a81ab",
