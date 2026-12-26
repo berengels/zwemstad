@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T01:07:48.185Z",
-  "attemptedAt": "2026-12-26T01:07:48.185Z",
+  "generatedAt": "2026-12-26T09:50:46.853Z",
+  "attemptedAt": "2026-12-26T09:50:46.853Z",
   "timezone": "Europe/Amsterdam",
   "registrySource": "https://www.rotterdamzwemt.nl/",
   "sources": [
@@ -16,7 +16,7 @@
       "poolId": "feijenoord",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-26T01:07:48.185Z",
+      "checkedAt": "2026-12-26T09:50:46.853Z",
       "count": 37,
       "message": "Gedateerd bronrooster"
     },
@@ -24,7 +24,7 @@
       "poolId": "hoek",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-26T01:07:48.185Z",
+      "checkedAt": "2026-12-26T09:50:46.853Z",
       "count": 37,
       "message": "Gedateerd bronrooster"
     },
@@ -47,7 +47,7 @@
         "2027-01-02",
         "2027-01-03"
       ],
-      "checkedAt": "2026-12-26T01:07:48.185Z",
+      "checkedAt": "2026-12-26T09:50:46.853Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -55,7 +55,7 @@
       "poolId": "ijsselmonde",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-26T01:07:48.185Z",
+      "checkedAt": "2026-12-26T09:50:46.853Z",
       "count": 43,
       "message": "Gedateerd bronrooster"
     },
@@ -63,7 +63,7 @@
       "poolId": "oostelijk",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-26T01:07:48.185Z",
+      "checkedAt": "2026-12-26T09:50:46.853Z",
       "count": 50,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -71,7 +71,7 @@
       "poolId": "oostervant",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-26T01:07:48.185Z",
+      "checkedAt": "2026-12-26T09:50:46.853Z",
       "count": 66,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -88,7 +88,7 @@
         "2026-12-28",
         "2026-12-30"
       ],
-      "checkedAt": "2026-12-26T01:07:48.185Z",
+      "checkedAt": "2026-12-26T09:50:46.853Z",
       "count": 3,
       "message": "Gedateerd bronrooster"
     },
@@ -111,7 +111,7 @@
         "2027-01-02",
         "2027-01-03"
       ],
-      "checkedAt": "2026-12-26T01:07:48.185Z",
+      "checkedAt": "2026-12-26T09:50:46.853Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -124,7 +124,7 @@
         "2026-12-31",
         "2027-01-01"
       ],
-      "checkedAt": "2026-12-26T01:07:48.185Z",
+      "checkedAt": "2026-12-26T09:50:46.853Z",
       "count": 45,
       "message": "Gedateerd bronrooster"
     },
@@ -132,7 +132,7 @@
       "poolId": "vanmaanen",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-26T01:07:48.185Z",
+      "checkedAt": "2026-12-26T09:50:46.853Z",
       "count": 49,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -143,7 +143,7 @@
         "2026-12-27",
         "2027-01-03"
       ],
-      "checkedAt": "2026-12-26T01:07:48.185Z",
+      "checkedAt": "2026-12-26T09:50:46.853Z",
       "count": 35,
       "message": "Gedateerd bronrooster"
     },
@@ -153,7 +153,7 @@
       "closedDates": [
         "2027-01-02"
       ],
-      "checkedAt": "2026-12-26T01:07:48.185Z",
+      "checkedAt": "2026-12-26T09:50:46.853Z",
       "count": 65,
       "message": "Gedateerd bronrooster"
     },
@@ -161,7 +161,7 @@
       "poolId": "zevenkamp",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-26T01:07:48.185Z",
+      "checkedAt": "2026-12-26T09:50:46.853Z",
       "count": 51,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -169,7 +169,7 @@
       "poolId": "zwemcentrum",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-26T01:07:48.185Z",
+      "checkedAt": "2026-12-26T09:50:46.853Z",
       "count": 66,
       "message": "Gedateerd bronrooster"
     }
