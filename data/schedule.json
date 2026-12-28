@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T01:01:48.078Z",
-  "attemptedAt": "2026-12-28T01:01:48.078Z",
+  "generatedAt": "2026-12-28T11:19:01.671Z",
+  "attemptedAt": "2026-12-28T11:19:01.671Z",
   "timezone": "Europe/Amsterdam",
   "registrySource": "https://www.rotterdamzwemt.nl/",
   "sources": [
@@ -16,7 +16,7 @@
       "poolId": "feijenoord",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-28T01:01:48.078Z",
+      "checkedAt": "2026-12-28T11:19:01.671Z",
       "count": 59,
       "message": "Gedateerd bronrooster"
     },
@@ -24,7 +24,7 @@
       "poolId": "hoek",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-28T01:01:48.078Z",
+      "checkedAt": "2026-12-28T11:19:01.671Z",
       "count": 34,
       "message": "Gedateerd bronrooster"
     },
@@ -47,7 +47,7 @@
         "2027-01-09",
         "2027-01-10"
       ],
-      "checkedAt": "2026-12-28T01:01:48.078Z",
+      "checkedAt": "2026-12-28T11:19:01.671Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -55,15 +55,15 @@
       "poolId": "ijsselmonde",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-28T01:01:48.078Z",
-      "count": 64,
+      "checkedAt": "2026-12-28T11:19:01.671Z",
+      "count": 63,
       "message": "Gedateerd bronrooster"
     },
     {
       "poolId": "oostelijk",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-28T01:01:48.078Z",
+      "checkedAt": "2026-12-28T11:19:01.671Z",
       "count": 50,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -71,7 +71,7 @@
       "poolId": "oostervant",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-28T01:01:48.078Z",
+      "checkedAt": "2026-12-28T11:19:01.671Z",
       "count": 66,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -82,7 +82,7 @@
         "2026-12-28",
         "2026-12-30"
       ],
-      "checkedAt": "2026-12-28T01:01:48.078Z",
+      "checkedAt": "2026-12-28T11:19:01.671Z",
       "count": 8,
       "message": "Gedateerd bronrooster"
     },
@@ -105,7 +105,7 @@
         "2027-01-09",
         "2027-01-10"
       ],
-      "checkedAt": "2026-12-28T01:01:48.078Z",
+      "checkedAt": "2026-12-28T11:19:01.671Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -116,7 +116,7 @@
         "2026-12-31",
         "2027-01-01"
       ],
-      "checkedAt": "2026-12-28T01:01:48.078Z",
+      "checkedAt": "2026-12-28T11:19:01.671Z",
       "count": 65,
       "message": "Gedateerd bronrooster"
     },
@@ -124,7 +124,7 @@
       "poolId": "vanmaanen",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-28T01:01:48.078Z",
+      "checkedAt": "2026-12-28T11:19:01.671Z",
       "count": 49,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -134,7 +134,7 @@
       "closedDates": [
         "2027-01-03"
       ],
-      "checkedAt": "2026-12-28T01:01:48.078Z",
+      "checkedAt": "2026-12-28T11:19:01.671Z",
       "count": 55,
       "message": "Gedateerd bronrooster"
     },
@@ -144,7 +144,7 @@
       "closedDates": [
         "2027-01-02"
       ],
-      "checkedAt": "2026-12-28T01:01:48.078Z",
+      "checkedAt": "2026-12-28T11:19:01.671Z",
       "count": 81,
       "message": "Gedateerd bronrooster"
     },
@@ -152,7 +152,7 @@
       "poolId": "zevenkamp",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-28T01:01:48.078Z",
+      "checkedAt": "2026-12-28T11:19:01.671Z",
       "count": 51,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -160,7 +160,7 @@
       "poolId": "zwemcentrum",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-28T01:01:48.078Z",
+      "checkedAt": "2026-12-28T11:19:01.671Z",
       "count": 83,
       "message": "Gedateerd bronrooster"
     }
@@ -371,18 +371,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwemcentrum-rotterdam"
     },
     {
-      "id": "8c749e0ddcbf22e478",
-      "poolId": "ijsselmonde",
-      "date": "2026-12-28",
-      "start": "10:30",
-      "end": "13:00",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
-    },
-    {
       "id": "029904134eae086dd3",
       "poolId": "rozenburcht",
       "date": "2026-12-28",
@@ -417,6 +405,18 @@
       "category": "Banenzwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
+    },
+    {
+      "id": "649021808572dfc2fd",
+      "poolId": "ijsselmonde",
+      "date": "2026-12-28",
+      "start": "11:30",
+      "end": "13:00",
+      "title": "Banenzwemmen",
+      "bassin": "Wedstrijdbad",
+      "category": "Banenzwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
       "id": "5f1f2c99233bea4b56",
@@ -1955,18 +1955,6 @@
       "sourceUrl": "https://zevenkampsering.sportfondsen.nl/tijden-tarieven/"
     },
     {
-      "id": "8b2c83a57f71e68a98",
-      "poolId": "ijsselmonde",
-      "date": "2026-12-30",
-      "start": "00:00",
-      "end": "23:59",
-      "title": "Gesloten (Oudejaarsdag)",
-      "bassin": "Gehele accommodatie",
-      "category": "Overig",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
-    },
-    {
       "id": "0509c33d12bb5e35f7",
       "poolId": "rozenburcht",
       "date": "2026-12-30",
@@ -2975,12 +2963,12 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
     },
     {
-      "id": "ce7ab99fd8eaaf0e7b",
+      "id": "c0af79e33b4d701b06",
       "poolId": "ijsselmonde",
       "date": "2026-12-31",
       "start": "00:00",
       "end": "23:59",
-      "title": "Gesloten (Nieuwjaarsdag)",
+      "title": "Gesloten (Oudejaarsdag)",
       "bassin": "Gehele accommodatie",
       "category": "Overig",
       "kind": "dated",
