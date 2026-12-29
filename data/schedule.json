@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T10:52:30.506Z",
-  "attemptedAt": "2026-12-29T10:52:30.506Z",
+  "generatedAt": "2026-12-29T21:49:50.708Z",
+  "attemptedAt": "2026-12-29T21:49:50.708Z",
   "timezone": "Europe/Amsterdam",
   "registrySource": "https://www.rotterdamzwemt.nl/",
   "sources": [
@@ -16,15 +16,15 @@
       "poolId": "feijenoord",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-29T10:52:30.506Z",
-      "count": 59,
+      "checkedAt": "2026-12-29T21:49:50.708Z",
+      "count": 58,
       "message": "Gedateerd bronrooster"
     },
     {
       "poolId": "hoek",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-29T10:52:30.506Z",
+      "checkedAt": "2026-12-29T21:49:50.708Z",
       "count": 34,
       "message": "Gedateerd bronrooster"
     },
@@ -47,7 +47,7 @@
         "2027-01-09",
         "2027-01-10"
       ],
-      "checkedAt": "2026-12-29T10:52:30.506Z",
+      "checkedAt": "2026-12-29T21:49:50.708Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -55,7 +55,7 @@
       "poolId": "ijsselmonde",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-29T10:52:30.506Z",
+      "checkedAt": "2026-12-29T21:49:50.708Z",
       "count": 63,
       "message": "Gedateerd bronrooster"
     },
@@ -63,7 +63,7 @@
       "poolId": "oostelijk",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-29T10:52:30.506Z",
+      "checkedAt": "2026-12-29T21:49:50.708Z",
       "count": 50,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -71,7 +71,7 @@
       "poolId": "oostervant",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-29T10:52:30.506Z",
+      "checkedAt": "2026-12-29T21:49:50.708Z",
       "count": 66,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -82,7 +82,7 @@
         "2026-12-28",
         "2026-12-30"
       ],
-      "checkedAt": "2026-12-29T10:52:30.506Z",
+      "checkedAt": "2026-12-29T21:49:50.708Z",
       "count": 8,
       "message": "Gedateerd bronrooster"
     },
@@ -105,7 +105,7 @@
         "2027-01-09",
         "2027-01-10"
       ],
-      "checkedAt": "2026-12-29T10:52:30.506Z",
+      "checkedAt": "2026-12-29T21:49:50.708Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -116,7 +116,7 @@
         "2026-12-31",
         "2027-01-01"
       ],
-      "checkedAt": "2026-12-29T10:52:30.506Z",
+      "checkedAt": "2026-12-29T21:49:50.708Z",
       "count": 65,
       "message": "Gedateerd bronrooster"
     },
@@ -124,7 +124,7 @@
       "poolId": "vanmaanen",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-29T10:52:30.506Z",
+      "checkedAt": "2026-12-29T21:49:50.708Z",
       "count": 49,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -134,7 +134,7 @@
       "closedDates": [
         "2027-01-03"
       ],
-      "checkedAt": "2026-12-29T10:52:30.506Z",
+      "checkedAt": "2026-12-29T21:49:50.708Z",
       "count": 55,
       "message": "Gedateerd bronrooster"
     },
@@ -144,7 +144,7 @@
       "closedDates": [
         "2027-01-02"
       ],
-      "checkedAt": "2026-12-29T10:52:30.506Z",
+      "checkedAt": "2026-12-29T21:49:50.708Z",
       "count": 81,
       "message": "Gedateerd bronrooster"
     },
@@ -152,7 +152,7 @@
       "poolId": "zevenkamp",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-29T10:52:30.506Z",
+      "checkedAt": "2026-12-29T21:49:50.708Z",
       "count": 51,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -160,7 +160,7 @@
       "poolId": "zwemcentrum",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2026-12-29T10:52:30.506Z",
+      "checkedAt": "2026-12-29T21:49:50.708Z",
       "count": 83,
       "message": "Gedateerd bronrooster"
     }
@@ -3779,14 +3779,14 @@
       "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
     },
     {
-      "id": "6052c69e95f5a67e61",
+      "id": "59f03d1021d5726405",
       "poolId": "feijenoord",
       "date": "2027-01-02",
       "start": "10:15",
-      "end": "11:15",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
+      "end": "12:15",
+      "title": "Gezinszwemmen",
+      "bassin": "Wedstrijd bad & Instructie bad",
+      "category": "Vrij zwemmen",
       "kind": "dated",
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
     },
@@ -3875,18 +3875,6 @@
       "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/zwembad-ijsselmonde"
     },
     {
-      "id": "6fc2dd400942a2b3e0",
-      "poolId": "feijenoord",
-      "date": "2027-01-02",
-      "start": "11:45",
-      "end": "13:45",
-      "title": "Vrijzwemmen",
-      "bassin": "Wedstrijd bad & Instructie bad",
-      "category": "Vrij zwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
-    },
-    {
       "id": "16ae77ac1e1a893b23",
       "poolId": "oostervant",
       "date": "2027-01-02",
@@ -3947,6 +3935,18 @@
       "sourceUrl": "https://vanmaanenbad.sportfondsen.nl/tijden-tarieven/"
     },
     {
+      "id": "ac9794ab997ac000e0",
+      "poolId": "feijenoord",
+      "date": "2027-01-02",
+      "start": "12:45",
+      "end": "14:45",
+      "title": "Vrijzwemmen",
+      "bassin": "Wedstrijd bad & Instructie bad",
+      "category": "Vrij zwemmen",
+      "kind": "dated",
+      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
+    },
+    {
       "id": "3e65348473ee9907dc",
       "poolId": "oostervant",
       "date": "2027-01-02",
@@ -3957,18 +3957,6 @@
       "category": "Zwemles",
       "kind": "weekly",
       "sourceUrl": "https://oostervant.sportfondsen.nl/tijden-tarieven-van-oostervant/"
-    },
-    {
-      "id": "117151515910638587",
-      "poolId": "feijenoord",
-      "date": "2027-01-02",
-      "start": "14:00",
-      "end": "15:00",
-      "title": "Banenzwemmen",
-      "bassin": "Wedstrijdbad",
-      "category": "Banenzwemmen",
-      "kind": "dated",
-      "sourceUrl": "https://www.sportbedrijfrotterdam.nl/locatie/sportcentrum-feijenoord"
     },
     {
       "id": "0a3a1fa348de825f2e",
