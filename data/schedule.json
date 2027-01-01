@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T10:58:04.801Z",
-  "attemptedAt": "2027-01-01T10:58:04.801Z",
+  "generatedAt": "2027-01-01T21:41:02.078Z",
+  "attemptedAt": "2027-01-01T21:41:02.078Z",
   "timezone": "Europe/Amsterdam",
   "registrySource": "https://www.rotterdamzwemt.nl/",
   "sources": [
@@ -16,17 +16,17 @@
       "poolId": "feijenoord",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2027-01-01T10:58:04.801Z",
+      "checkedAt": "2027-01-01T21:41:02.078Z",
       "count": 58,
       "message": "Gedateerd bronrooster"
     },
     {
       "poolId": "hoek",
-      "status": "ok",
-      "closedDates": [],
+      "status": "error",
       "checkedAt": "2027-01-01T10:58:04.801Z",
+      "closedDates": [],
       "count": 34,
-      "message": "Gedateerd bronrooster"
+      "message": "Verversen mislukt: Geen herkenbaar rooster; eerdere gegevens blijven bewaard"
     },
     {
       "poolId": "hoogvliet",
@@ -47,7 +47,7 @@
         "2027-01-09",
         "2027-01-10"
       ],
-      "checkedAt": "2027-01-01T10:58:04.801Z",
+      "checkedAt": "2027-01-01T21:41:02.078Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -55,7 +55,7 @@
       "poolId": "ijsselmonde",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2027-01-01T10:58:04.801Z",
+      "checkedAt": "2027-01-01T21:41:02.078Z",
       "count": 63,
       "message": "Gedateerd bronrooster"
     },
@@ -63,7 +63,7 @@
       "poolId": "oostelijk",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2027-01-01T10:58:04.801Z",
+      "checkedAt": "2027-01-01T21:41:02.078Z",
       "count": 49,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -71,7 +71,7 @@
       "poolId": "oostervant",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2027-01-01T10:58:04.801Z",
+      "checkedAt": "2027-01-01T21:41:02.078Z",
       "count": 65,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -92,7 +92,7 @@
         "2027-01-09",
         "2027-01-10"
       ],
-      "checkedAt": "2027-01-01T10:58:04.801Z",
+      "checkedAt": "2027-01-01T21:41:02.078Z",
       "count": 2,
       "message": "Gedateerd bronrooster"
     },
@@ -115,7 +115,7 @@
         "2027-01-09",
         "2027-01-10"
       ],
-      "checkedAt": "2027-01-01T10:58:04.801Z",
+      "checkedAt": "2027-01-01T21:41:02.078Z",
       "count": 0,
       "message": "Sluitingsmeldingen voor 14 dagen in het bronrooster"
     },
@@ -126,7 +126,7 @@
         "2026-12-31",
         "2027-01-01"
       ],
-      "checkedAt": "2027-01-01T10:58:04.801Z",
+      "checkedAt": "2027-01-01T21:41:02.078Z",
       "count": 65,
       "message": "Gedateerd bronrooster"
     },
@@ -134,7 +134,7 @@
       "poolId": "vanmaanen",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2027-01-01T10:58:04.801Z",
+      "checkedAt": "2027-01-01T21:41:02.078Z",
       "count": 47,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -144,7 +144,7 @@
       "closedDates": [
         "2027-01-03"
       ],
-      "checkedAt": "2027-01-01T10:58:04.801Z",
+      "checkedAt": "2027-01-01T21:41:02.078Z",
       "count": 55,
       "message": "Gedateerd bronrooster"
     },
@@ -154,7 +154,7 @@
       "closedDates": [
         "2027-01-02"
       ],
-      "checkedAt": "2027-01-01T10:58:04.801Z",
+      "checkedAt": "2027-01-01T21:41:02.078Z",
       "count": 81,
       "message": "Gedateerd bronrooster"
     },
@@ -162,7 +162,7 @@
       "poolId": "zevenkamp",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2027-01-01T10:58:04.801Z",
+      "checkedAt": "2027-01-01T21:41:02.078Z",
       "count": 49,
       "message": "Standaardweek; uitzonderingen controleren"
     },
@@ -170,7 +170,7 @@
       "poolId": "zwemcentrum",
       "status": "ok",
       "closedDates": [],
-      "checkedAt": "2027-01-01T10:58:04.801Z",
+      "checkedAt": "2027-01-01T21:41:02.078Z",
       "count": 85,
       "message": "Gedateerd bronrooster"
     }
